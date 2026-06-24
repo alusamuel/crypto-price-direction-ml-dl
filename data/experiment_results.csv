@@ -1,0 +1,9 @@
+experiment_id,model,accuracy,precision,recall,f1,roc_auc,notes
+EXP-04,Gradient Boosting,0.5274089206673477,0.5233853006681515,0.562777967841259,0.5423672931091329,0.5395907126236686,Traditional ML model using engineered OHLCV and indicator features.
+EXP-03,Random Forest,0.5292815798433776,0.5240121580547112,0.589804994868286,0.5549653951392242,0.5378855900798688,Traditional ML model using engineered OHLCV and indicator features.
+EXP-05,TensorFlow Sequential Dense NN,0.527919645897174,0.524671052631579,0.545672254533014,0.5349656213315446,0.537593268452578,"Dense Sequential API model with dropout, batch normalization, and L2 regularization."
+EXP-01,Logistic Regression,0.5258767449778686,0.5228476821192053,0.5401984262743756,0.5313814571765102,0.5366375859879456,Traditional ML model using engineered OHLCV and indicator features.
+EXP-02,SVM RBF,0.5234933605720122,0.5178263369752731,0.6161477933629832,0.5627245742852679,0.5332294276698447,Traditional ML model using engineered OHLCV and indicator features.
+EXP-06,TensorFlow Functional Dense NN,0.5171944160708206,0.512,0.6349640780020527,0.5668906536346976,0.5206262673501842,"Functional API model with skip connection, dropout, batch normalization, and L2 regularization."
+EXP-00,Majority Class Baseline,0.49761661559414366,0.49761661559414366,1.0,0.6645447311583494,0.5,Predicts the most common class in the training data.
+EXP-07,TensorFlow LSTM Sequence Model,0.4986324786324786,0.49661154784494443,0.6299862448418156,0.555403971502198,0.49937290598522377,LSTM sequence model using last 24 candles.
